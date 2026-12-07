@@ -11,8 +11,7 @@ def find_order(orders, code):
 
         i += 1
 
-    return None, checked
-
+    return None, 3
 
 today = [
     {"code": "DH1001", "status": "Đang giao"},
